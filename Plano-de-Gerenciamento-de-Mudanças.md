@@ -1,0 +1,58 @@
+# Plano de Gerenciamento de Mudanças
+
+Este documento tem como finalidade identificar os papéis e responsabilidades, definir processos e ferramentas a serem utilizados para o controle de solicitações de mudanças (change request).
+
+#### Papéis e responsabilidades
+
+Papel     | Responsabilidade
+--------- | --------------
+Solicitante | Responsável por solicitar mudanças no projeto. Pode ser cliente, gerente, desenvolvedor.
+Gerente    | Avalia o impacto das mudanças sobre os aspectos do escopo, prazo e custo. Documenta e submete as solicitações ao CCM
+Comitê de controle de mudanças   | Responsável por autorizar ou rejeitar as solicitações de mudança
+
+#### Processo de Controle de Mudanças
+
+##### Solicitação da Mudança
+
+Uma mudança pode ser originada por qualquer _stakeholder_. Quem solicita a mudança é chamado de solicitante. Assim que a solicitação é gerada, ela fica com o status de aberta, até que o CCM ou o gerente aceite-a ou recuse-a.
+
+##### Documentar e Submeter
+
+As solicitações devem estar documentadas e descritas no GitHub através do uso de _issues_, com as respectivas labels identificando o estado da solicitação e o tipo da mudança.
+
+##### Aprovação
+
+A aprovação pode ser feita pelo gerente ou pelo CCM. Após a autorização ou aprovação da solicitação da mudança, ela se torna uma tarefa e deve ser escolhida por algum responsável, normalmente, desenvolvedores. Se necessário, novos _baselines_ de escopo, cronograma e custos serão estabelecidos com base nas _baselines_ anteriores. A equipe estará formalmente autorizado a iniciar a execução das mudanças. 
+
+##### Tipos de Mudanças
+
+Cada solicitante deve adicionar a `label` correspondente ao tipo de mudança solicitada:
+
+Tipo de Mudança | Label
+------------- | --------------
+Melhoria | `enhancement`
+Bug | `bug`
+Nova funcionalidade | `new feature`
+
+##### Estados das solicitações
+
+Cada solicitação contém um estado que também deve ser representado através de uma `label`:
+
+Estado | Label
+------------- | --------------
+Aberta | `open`
+Aceita | `accepted`
+Recusada | `rejected`
+Em Progresso | `in progress`
+Finalizada | `closed`
+
+##### Avaliar Impacto da Mudança
+
+O gerente de mudanças deverá coordenar com a equipe a avaliação do impacto gerado pela solicitação de mudança proposta, conforme a tabela a seguir:
+
+
+Impacto | Análise
+------------- | --------------
+Custo | Avaliar a variação de custo ajustando o escopo e tempo, custo final do projeto
+Cronograma | Avaliar a alteração no prazo final do projeto e avaliar riscos associados com a mudança de cronograma (escopo e custos associados)
+Escopo | Avaliar o plano de trabalho
