@@ -44,7 +44,9 @@ Aberta | `open`
 Aceita | `accepted`
 Recusada | `rejected`
 Em Progresso | `in progress`
-Finalizada | `closed`
+Finalizada | -
+
+Quando a solicitação está finalizada, a issue deve ser fechada através de um commit, não sendo necessária adicionar uma `label` específica.
 
 ##### Avaliar Impacto da Mudança
 
