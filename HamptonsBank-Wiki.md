@@ -1,0 +1,1 @@
+Espaço destinado a documentação do projeto HamptonsBank.
