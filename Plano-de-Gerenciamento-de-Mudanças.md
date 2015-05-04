@@ -38,13 +38,13 @@ Nova funcionalidade | `new feature`
 
 Cada solicitação contém um estado que também deve ser representado através de uma `label`:
 
-Estado | Label
-------------- | --------------
-Aberta | `open`
-Aceita | `accepted`
-Recusada | `rejected`
-Em Progresso | `in progress`
-Finalizada | -
+Estado | Label | Descrição
+------------- | -------------- | --------------
+Aberta | `open` | Mudança solicitada, mas ainda não avaliada pelo CCM ou gerente
+Aceita | `accepted` | Mudança aceita pelo CCM ou gerente, pronta para ser implementada
+Recusada | `rejected` | Mudança recusada pelo CCM ou gerente
+Em Progresso | `in progress` | Mudança em desenvolvimento
+Finalizada | - | Mudança finalizada
 
 Quando a solicitação está finalizada, a issue deve ser fechada através de um commit, não sendo necessária adicionar uma `label` específica.
 
