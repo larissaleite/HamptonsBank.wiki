@@ -66,7 +66,8 @@ Prazo estimado | Avaliar o tempo destinado à implementação da tarefa
 Prioridade | Avaliar prioridade da mudança (`+`, `++`, `+++`)
 
 A prioridade é definida independentemente do tipo da mudança. Cada caso é julgado particularmente.
-Ao fim da análise, deve-se dar o parecer de viabilidade da mudança: viável ou não viável, seguindo o template abaixo:
+Ao fim da análise, deve-se dar o parecer de viabilidade da mudança: viável ou não viável, adicionando à issue a label correspondente à prioridade.
+A análise de viabilidade da mudança deve seguir o template abaixo:
 
 >### Análise da viabilidade da mudança
 >
