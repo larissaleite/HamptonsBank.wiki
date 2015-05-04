@@ -68,8 +68,8 @@ Ao fim da análise, deve-se dar o parecer de viabilidade da mudança: viável ou
 
 >### Análise da viabilidade da mudança
 >
->- Impacto: mínimo
->- Custo: ...
+>- Impacto: baixo
+>- Custo: $$
 >- Cronograma: nenhuma alteração no cronograma
 >- Prazo estimado: 12/04/2016
 >
