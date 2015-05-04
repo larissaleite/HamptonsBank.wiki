@@ -64,7 +64,16 @@ Custo | Avaliar a variação de custo ajustando o custo final do projeto se nece
 Cronograma | Avaliar a alteração no prazo final do projeto e avaliar riscos associados com a mudança de cronograma
 Prazo estimado | Avaliar o tempo destinado à implementação da tarefa
 
-Ao fim da análise, deve-se dar o parecer de viabilidade da mudança: viável ou não viável.
+Ao fim da análise, deve-se dar o parecer de viabilidade da mudança: viável ou não viável, seguindo o template abaixo:
+
+>### Análise da viabilidade da mudança
+>
+>- Impacto: mínimo
+>- Custo: ...
+>- Cronograma: nenhuma alteração no cronograma
+>- Prazo estimado: 12/04/2016
+>
+>Viabilidade: **viável**
 
 ##### Validar implementação da mudança
 
