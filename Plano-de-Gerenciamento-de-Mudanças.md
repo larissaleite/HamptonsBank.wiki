@@ -20,10 +20,6 @@ Uma mudança pode ser originada por qualquer _stakeholder_. Quem solicita a muda
 
 As solicitações devem estar documentadas e descritas no GitHub através do uso de _issues_, com as respectivas labels identificando o estado da solicitação e o tipo da mudança.
 
-##### Aprovação
-
-A aprovação pode ser feita pelo gerente ou pelo CCM. Após a autorização ou aprovação da solicitação da mudança, ela se torna uma tarefa e deve ser escolhida por algum responsável, normalmente, desenvolvedores. Se necessário, novos _baselines_ de escopo, cronograma e custos serão estabelecidos com base nas _baselines_ anteriores. A equipe estará formalmente autorizado a iniciar a execução das mudanças. 
-
 ##### Tipos de Mudanças
 
 Cada solicitante deve adicionar a `label` correspondente ao tipo de mudança solicitada:
@@ -46,10 +42,16 @@ Aceita* | `accepted*` | Mudança implementada, mas que não foi aprovada na vali
 Recusada | `rejected` | Mudança recusada pelo CCM ou gerente
 Em Progresso | `in progress` | Mudança em desenvolvimento
 Implementada | `implemented` | Mudança implementada
-Validada | `validated` | Mudança validada
+Aprovada | `approved` | Mudança validada e aprovada
 Finalizada | - | Mudança finalizada 
 
-Quando a mudança for implementada, ela ainda não está finalizada. A issue correspondente deve ser referenciada através de um commit. Após a implementação, a mudança ainda precisa ser validada. Após a validação, a issue pode retornar ao status **aberta**, caso ainda haja algum problema, ou ser fechada e seu status mudado para **finalizada**, não sendo necessária adicionar uma `label` específica.
+Quando a mudança for implementada, ela ainda não está finalizada. A issue correspondente deve ser referenciada através de um commit. Após a implementação, a mudança ainda precisa ser validada pela equipe de controle de qualiade. Após a validação, a issue pode ter seu status modificado para **aceita***, caso tenha sido encontrado algum problema durante a validação, ou ser **aprovada**, quando nenhum problema for encontrado. Nesse caso, ela é considerada **finalizada**, não sendo necessário adicionar uma `label` específica, apenas fechar a issue.
+
+##### Aprovação
+
+A aprovação pode ser feita pelo gerente ou pelo CCM. Após a autorização ou aprovação da solicitação da mudança, ela se torna uma tarefa e deve ser escolhida por algum responsável, normalmente, desenvolvedores. A equipe estará formalmente autorizado a iniciar a execução das mudanças.
+Se rejeitada, a solicitação é considerada **finalizada** e a issue correspondente deve ser fechada.
+A aprovação depende diretamente da análise de viabilidade da mudança, detalhada na sessão seguinte.
 
 ##### Analisar viabilidade da mudança
 
@@ -57,7 +59,7 @@ O gerente de mudanças deverá coordenar com a equipe a avaliação do impacto g
 
 Tipo | Análise
 ------------- | --------------
-Impacto | Avaliar impacto geral da mudança no projeto já existente
+Impacto | Avaliar impacto geral da mudança no projeto já existente (baixo, médio, alto)
 Custo | Avaliar a variação de custo ajustando o custo final do projeto se necessário
 Cronograma | Avaliar a alteração no prazo final do projeto e avaliar riscos associados com a mudança de cronograma
 Prazo estimado | Avaliar o tempo destinado à implementação da tarefa
@@ -67,3 +69,11 @@ Ao fim da análise, deve-se dar o parecer de viabilidade da mudança: viável ou
 ##### Validar implementação da mudança
 
 Após implementada, o setor de controle de qualidade deve realizar a validação da mudança. Dessa forma, seu status deve passar de **implementada** para **validada**, quando aprovada, ou **aceita***, quando problemas foram detectados e devem ser corrigidos.
+A validação da implementação da mudança deve seguir o seguinte template:
+>### Validação da implementação da mudança
+>
+>Interessados na validação: @LucasPoke,  @LarissaLeite
+>
+>Problemas encontrados:
+>- Descricao
+>  - Responsavel pela validação: @LucasPoke
