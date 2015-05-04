@@ -42,6 +42,7 @@ Estado | Label | Descrição
 ------------- | -------------- | --------------
 Aberta | `open` | Mudança solicitada, mas ainda não avaliada pelo CCM ou gerente
 Aceita | `accepted` | Mudança aceita pelo CCM ou gerente, pronta para ser implementada
+Aceita* | `accepted*` | Mudança implementada, mas que não foi aprovada na validação e dessa forma necessita ser implementada novamente 
 Recusada | `rejected` | Mudança recusada pelo CCM ou gerente
 Em Progresso | `in progress` | Mudança em desenvolvimento
 Implementada | `implemented` | Mudança implementada
@@ -65,4 +66,4 @@ Ao fim da análise, deve-se dar o parecer de viabilidade da mudança: viável ou
 
 ##### Validar implementação da mudança
 
-Após implementada, o setor de controle de qualidade deve realizar a validação da mudança. Dessa forma, seu status deve passar de **implementada** para **validada**, quando aprovada, ou **aceita**, quando problemas foram detectados e devem ser corrigidos.
+Após implementada, o setor de controle de qualidade deve realizar a validação da mudança. Dessa forma, seu status deve passar de **implementada** para **validada**, quando aprovada, ou **aceita***, quando problemas foram detectados e devem ser corrigidos.
