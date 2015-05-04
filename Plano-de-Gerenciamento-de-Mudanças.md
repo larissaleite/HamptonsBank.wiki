@@ -50,13 +50,19 @@ Finalizada | - | Mudança finalizada
 
 Quando a mudança for implementada, ela ainda não está finalizada. A issue correspondente deve ser referenciada através de um commit. Após a implementação, a mudança ainda precisa ser validada. Após a validação, a issue pode retornar ao status **aberta**, caso ainda haja algum problema, ou ser fechada e seu status mudado para **finalizada**, não sendo necessária adicionar uma `label` específica.
 
-##### Avaliar Impacto da Mudança
+##### Analisar viabilidade da mudança
 
 O gerente de mudanças deverá coordenar com a equipe a avaliação do impacto gerado pela solicitação de mudança proposta, conforme a tabela a seguir:
 
-
-Impacto | Análise
+Tipo | Análise
 ------------- | --------------
-Custo | Avaliar a variação de custo ajustando o escopo e tempo, custo final do projeto
-Cronograma | Avaliar a alteração no prazo final do projeto e avaliar riscos associados com a mudança de cronograma (escopo e custos associados)
-Escopo | Avaliar o plano de trabalho
+Impacto | Avaliar impacto geral da mudança no projeto já existente
+Custo | Avaliar a variação de custo ajustando o custo final do projeto se necessário
+Cronograma | Avaliar a alteração no prazo final do projeto e avaliar riscos associados com a mudança de cronograma
+Prazo estimado | Avaliar o tempo destinado à implementação da tarefa
+
+Ao fim da análise, deve-se dar o parecer de viabilidade da mudança: viável ou não viável.
+
+##### Validar implementação da mudança
+
+Após implementada, o setor de controle de qualidade deve realizar a validação da mudança. Dessa forma, seu status deve passar de **implementada** para **validada**, quando aprovada, ou **aceita**, quando problemas foram detectados e devem ser corrigidos.
