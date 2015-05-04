@@ -48,7 +48,7 @@ Implementada | `implemented` | Mudança implementada
 Validada | `validated` | Mudança validada
 Finalizada | - | Mudança finalizada 
 
-Quando a mudança foi implementada, ela ainda não está finalizada. A issue correspondente deve ser referenciada através de um commit. Após a implementação, a mudança ainda precisa ser validada. Após a validação, a issue deve ser fechada e seu status muda para **finalizada**, não sendo necessária adicionar uma `label` específica.
+Quando a mudança for implementada, ela ainda não está finalizada. A issue correspondente deve ser referenciada através de um commit. Após a implementação, a mudança ainda precisa ser validada. Após a validação, a issue pode retornar ao status **aberta**, caso ainda haja algum problema, ou ser fechada e seu status mudado para **finalizada**, não sendo necessária adicionar uma `label` específica.
 
 ##### Avaliar Impacto da Mudança
 
