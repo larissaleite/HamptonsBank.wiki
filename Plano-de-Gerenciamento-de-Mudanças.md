@@ -44,9 +44,11 @@ Aberta | `open` | Mudança solicitada, mas ainda não avaliada pelo CCM ou geren
 Aceita | `accepted` | Mudança aceita pelo CCM ou gerente, pronta para ser implementada
 Recusada | `rejected` | Mudança recusada pelo CCM ou gerente
 Em Progresso | `in progress` | Mudança em desenvolvimento
-Finalizada | - | Mudança finalizada
+Implementada | `implemented` | Mudança implementada
+Validada | `validated` | Mudança validada
+Finalizada | - | Mudança finalizada 
 
-Quando a solicitação está finalizada, a issue deve ser fechada através de um commit, não sendo necessária adicionar uma `label` específica.
+Quando a mudança foi implementada, ela ainda não está finalizada. A issue correspondente deve ser referenciada através de um commit. Após a implementação, a mudança ainda precisa ser validada. Após a validação, a issue deve ser fechada e seu status muda para **finalizada**, não sendo necessária adicionar uma `label` específica.
 
 ##### Avaliar Impacto da Mudança
 
