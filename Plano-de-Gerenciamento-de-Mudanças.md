@@ -63,7 +63,9 @@ Impacto | Avaliar impacto geral da mudança no projeto já existente (baixo, mé
 Custo | Avaliar a variação de custo ajustando o custo final do projeto se necessário
 Cronograma | Avaliar a alteração no prazo final do projeto e avaliar riscos associados com a mudança de cronograma
 Prazo estimado | Avaliar o tempo destinado à implementação da tarefa
+Prioridade | Avaliar prioridade da mudança (`+`, `++`, `+++`)
 
+A prioridade é definida independentemente do tipo da mudança. Cada caso é julgado particularmente.
 Ao fim da análise, deve-se dar o parecer de viabilidade da mudança: viável ou não viável, seguindo o template abaixo:
 
 >### Análise da viabilidade da mudança
