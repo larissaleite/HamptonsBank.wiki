@@ -84,5 +84,5 @@ A validação da implementação da mudança deve seguir o seguinte template:
 >Interessados na validação: @LucasPoke,  @LarissaLeite
 >
 >Problemas encontrados:
->- Descricao
+>- Descrição do problema
 >  - Responsavel pela validação: @LucasPoke
