@@ -43,9 +43,10 @@ Recusada | `rejected` | Mudança recusada pelo CCM ou gerente
 Em Progresso | `in progress` | Mudança em desenvolvimento
 Implementada | `implemented` | Mudança implementada
 Aprovada | `approved` | Mudança validada e aprovada
+Integrada | `integrated` | Mudança integrada ao projeto
 Finalizada | - | Mudança finalizada 
 
-Quando a mudança for implementada, ela ainda não está finalizada. A issue correspondente deve ser referenciada através de um commit. Após a implementação, a mudança ainda precisa ser validada pela equipe de controle de qualiade. Após a validação, a issue pode ter seu status modificado para **aceita***, caso tenha sido encontrado algum problema durante a validação, ou ser **aprovada**, quando nenhum problema for encontrado. Nesse caso, ela é considerada **finalizada**, não sendo necessário adicionar uma `label` específica, apenas fechar a issue.
+Quando a mudança for implementada, ela ainda não está finalizada. A issue correspondente deve ser referenciada através de um commit. Após a implementação, a mudança ainda precisa ser validada pela equipe de controle de qualiade. Após a validação, a issue pode ter seu status modificado para **aceita***, caso tenha sido encontrado algum problema durante a validação, ou ser **aprovada**, quando nenhum problema for encontrado. Após ser aprovada, a mudança deve ser integrada ao alguma versão em produção do projeto, a qual deve ser identificada após adicionar a `label`. Nesse caso, ela é considerada **finalizada**, não sendo necessário adicionar uma `label` específica pra esse status, apenas fechar a issue.
 
 ##### Aprovação
 
