@@ -85,6 +85,8 @@ Após implementada, o setor de controle de qualidade deve realizar a validação
 A validação da implementação da mudança deve seguir o seguinte template:
 >### Validação da implementação da mudança
 >
+>Tag de testes associada: t01.03
+>
 >Interessados na validação: @LucasPoke,  @LarissaLeite
 >
 >Problemas encontrados:
